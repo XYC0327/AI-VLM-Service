@@ -1,0 +1,5 @@
+.env
+temp_uploads/
+__pycache__/
+.venv/
+.vscode/
